@@ -1,6 +1,6 @@
 Welcome to the Game-AI wiki! 
 
-Here we introduce publications of our lab in terms of Game AI. What's more, some related work are also been introduced.
+Here we introduce publications in terms of Game AI. What's more, some related work are also been introduced.
 
 ## Publications of Deep Reinforcement Learning in Games
 + [Tutorial](https://github.com/wwxFromTju/awesome-reinforcement-learning-zh)
