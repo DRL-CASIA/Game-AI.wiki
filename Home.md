@@ -5,6 +5,7 @@ Here we introduce publications in terms of Game AI. What's more, some related wo
 ## Publications of Deep Reinforcement Learning in Games
 + [Tutorial](https://github.com/wwxFromTju/awesome-reinforcement-learning-zh)
 + [Reinforcement Learning with Motion Planning](https://github.com/eleurent/phd-bibliography)
++ [Ape-x and R2D2](https://github.com/neka-nat/distributed_rl)
 
 ## Simulation Platform
 + [OpenAI Gym](https://github.com/openai/gym)
